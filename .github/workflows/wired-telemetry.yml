@@ -1,0 +1,39 @@
+name: Wired Telemetry Sync
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-telemetry:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Copland OS telemetry SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_OWNER: ${{ github.repository_owner }}
+        run: python .github/scripts/update_telemetry.py
+
+      - name: Commit updated telemetry
+        run: |
+          git config user.name "NAVI Telemetry Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet assets/wired-telemetry.svg; then
+            echo "No telemetry delta."
+            exit 0
+          fi
+          git add assets/wired-telemetry.svg
+          git commit -m "chore(telemetry): sync wired telemetry svg"
+          git push
