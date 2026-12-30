@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-label="NAVI Copland OS Enterprise Header">
+  <defs>
+    <linearGradient id="voidGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00000B"/>
+      <stop offset="60%" stop-color="#040816"/>
+      <stop offset="100%" stop-color="#081024"/>
+    </linearGradient>
+    <linearGradient id="irisGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A3F5FA"/>
+      <stop offset="50%" stop-color="#7FD8E8"/>
+      <stop offset="100%" stop-color="#446093"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#081024"/>
+      <stop offset="50%" stop-color="#122042"/>
+      <stop offset="100%" stop-color="#081024"/>
+    </linearGradient>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#7FD8E8" opacity="0.045"/>
+    </pattern>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#13213F" stroke-width="0.6" opacity="0.55"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes sweep { 0% { transform: translateY(-20px); opacity: 0; } 20% { opacity: 0.22; } 80% { opacity: 0.22; } 100% { transform: translateY(330px); opacity: 0; } }
+      .cursor { animation: blink 1.05s steps(1, end) infinite; }
+      .status-dot { animation: pulse 2.2s ease-in-out infinite; }
+      .scan-beam { animation: sweep 5.5s linear infinite; }
+    </style>
+  </defs>
+
+  <!-- Outer Void & Grid -->
+  <rect width="900" height="330" rx="8" fill="url(#voidGrad)"/>
+  <rect width="900" height="330" rx="8" fill="url(#grid)"/>
+
+  <!-- Outer Copland Frame -->
+  <rect x="1" y="1" width="898" height="328" rx="7" fill="none" stroke="#253D6E" stroke-width="1.2"/>
+
+  <!-- Top OS Window Bar -->
+  <rect x="1" y="1" width="898" height="34" rx="7" fill="url(#barGrad)"/>
+  <rect x="1" y="25" width="898" height="10" fill="url(#barGrad)"/>
+  <line x1="1" y1="35" x2="899" y2="35" stroke="#253D6E" stroke-width="1"/>
+
+  <!-- Window Controls & Title -->
+  <circle cx="22" cy="18" r="4.5" fill="#FF4D6D" opacity="0.9"/>
+  <circle cx="38" cy="18" r="4.5" fill="#F5B74F" opacity="0.9"/>
+  <circle cx="54" cy="18" r="4.5" fill="#4ADE80" opacity="0.9"/>
+  <text x="74" y="22" class="mono" font-size="11.5" font-weight="700" fill="#7FD8E8" letter-spacing="1.4">COPLAND OS ENTERPRISE // NAVI v4.11</text>
+
+  <!-- Online Status Pill -->
+  <rect x="742" y="9" width="142" height="18" rx="3" fill="#040816" stroke="#253D6E" stroke-width="1"/>
+  <circle cx="755" cy="18" r="3.5" fill="#4ADE80" class="status-dot" filter="url(#glow)"/>
+  <text x="765" y="21.5" class="mono" font-size="10.5" font-weight="700" fill="#4ADE80" letter-spacing="1">WIRED_ONLINE</text>
+
+  <!-- Corner Registration Marks -->
+  <g stroke="#628BBB" stroke-width="1" opacity="0.7">
+    <path d="M 16 54 L 16 46 L 24 46" fill="none"/>
+    <path d="M 884 54 L 884 46 L 876 46" fill="none"/>
+    <path d="M 16 306 L 16 314 L 24 314" fill="none"/>
+    <path d="M 884 306 L 884 314 L 876 314" fill="none"/>
+  </g>
+
+  <!-- Left Panel: Copland Eye / Concentric Iris & Wireframe -->
+  <g transform="translate(155, 182)">
+    <!-- Subtle Back Halo -->
+    <circle cx="0" cy="0" r="96" fill="#060D1E" stroke="#13213F" stroke-width="1"/>
+
+    <!-- Outer Dashed Ring (Rotating CW) -->
+    <circle cx="0" cy="0" r="88" fill="none" stroke="#446093" stroke-width="1.2" stroke-dasharray="10 6 3 6">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="36s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Mid Wireframe Hexagon (Rotating CCW) -->
+    <polygon points="0,-72 62,-36 62,36 0,72 -62,36 -62,-36" fill="none" stroke="#253D6E" stroke-width="1.2">
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="28s" repeatCount="indefinite"/>
+    </polygon>
+
+    <!-- Inner Segmented Arc Ring (Rotating CW) -->
+    <circle cx="0" cy="0" r="56" fill="none" stroke="#7FD8E8" stroke-width="1.6" stroke-dasharray="32 14 8 14" opacity="0.85">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="18s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Concentric Iris Rings -->
+    <circle cx="0" cy="0" r="40" fill="#040816" stroke="#628BBB" stroke-width="1"/>
+    <circle cx="0" cy="0" r="28" fill="none" stroke="url(#irisGrad)" stroke-width="2" filter="url(#glow)"/>
+    <circle cx="0" cy="0" r="14" fill="#00000B" stroke="#A3F5FA" stroke-width="1.4"/>
+    <circle cx="0" cy="0" r="5" fill="#A3F5FA" filter="url(#glow)">
+      <animate attributeName="r" values="4.5;6;4.5" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Crosshair Axes -->
+    <line x1="-104" y1="0" x2="-46" y2="0" stroke="#446093" stroke-width="1"/>
+    <line x1="46" y1="0" x2="104" y2="0" stroke="#446093" stroke-width="1"/>
+    <line x1="0" y1="-104" x2="0" y2="-46" stroke="#446093" stroke-width="1"/>
+    <line x1="0" y1="46" x2="0" y2="104" stroke="#446093" stroke-width="1"/>
+
+    <!-- Micro Label under Iris -->
+    <text x="0" y="114" text-anchor="middle" class="mono" font-size="9.5" fill="#4E6B8E" letter-spacing="1.6">EYE_PROTOCOL // LAYER_07</text>
+  </g>
+
+  <!-- Right Panel: Terminal Output Console -->
+  <rect x="296" y="54" width="578" height="252" rx="5" fill="#040816" stroke="#253D6E" stroke-width="1"/>
+  <rect x="296" y="54" width="578" height="24" rx="5" fill="#081024"/>
+  <line x1="296" y1="78" x2="874" y2="78" stroke="#253D6E" stroke-width="1"/>
+  <text x="310" y="70" class="mono" font-size="10.5" fill="#8BA8C8" letter-spacing="1">SESSION :: /dev/tty_wired0</text>
+  <text x="858" y="70" text-anchor="end" class="mono" font-size="10" fill="#4E6B8E">UID: 240697319</text>
+
+  <!-- Terminal Lines -->
+  <g class="mono" font-size="13">
+    <text x="316" y="106" fill="#4ADE80">root@the-wired:~$</text>
+    <text x="456" y="106" fill="#EDF7FF">./navi_boot --node dvcdvcdd</text>
+
+    <line x1="316" y1="120" x2="854" y2="120" stroke="#13213F" stroke-width="1"/>
+
+    <text x="316" y="146" fill="#4E6B8E">KERNEL</text>
+    <text x="412" y="146" fill="#628BBB">::</text>
+    <text x="436" y="146" fill="#7FD8E8">COPLAND_OS_ENTERPRISE</text>
+    <text x="646" y="146" fill="#4ADE80">[VERIFIED]</text>
+
+    <text x="316" y="172" fill="#4E6B8E">NODE_ID</text>
+    <text x="412" y="172" fill="#628BBB">::</text>
+    <text x="436" y="172" fill="#A3F5FA" font-weight="700" font-size="15" filter="url(#glow)">dvcdvcdd</text>
+    <text x="526" y="172" fill="#8BA8C8">/ Anjas.Immanuelajnthn</text>
+
+    <text x="316" y="198" fill="#4E6B8E">DOMAIN</text>
+    <text x="412" y="198" fill="#628BBB">::</text>
+    <text x="436" y="198" fill="#EDF7FF">Local AI · Web Systems · Mobile Apps</text>
+
+    <text x="316" y="224" fill="#4E6B8E">UPLINK</text>
+    <text x="412" y="224" fill="#628BBB">::</text>
+    <text x="436" y="224" fill="#F5B74F">ACTIVE // OPEN FOR COLLABORATION</text>
+
+    <line x1="316" y1="242" x2="854" y2="242" stroke="#13213F" stroke-width="1"/>
+
+    <text x="316" y="268" fill="#7FD8E8" font-style="italic">"Present day, present time. Hahahaha!"</text>
+
+    <text x="316" y="293" fill="#4ADE80">navi@dvcdvcdd:~$</text>
+    <text x="456" y="293" fill="#8BA8C8">awaiting_transmission</text>
+    <rect x="630" y="281" width="9" height="14" fill="#A3F5FA" class="cursor"/>
+  </g>
+
+  <!-- Subtle CRT Scanlines & Sweep Beam -->
+  <rect width="900" height="330" rx="8" fill="url(#scanlines)" pointer-events="none"/>
+  <rect x="2" y="0" width="896" height="12" fill="#7FD8E8" opacity="0.06" class="scan-beam" pointer-events="none"/>
+</svg>
