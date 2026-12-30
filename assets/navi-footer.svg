@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" role="img" aria-label="NAVI Transmission Footer">
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#23275D"/>
+      <stop offset="50%" stop-color="#7FD8E8"/>
+      <stop offset="100%" stop-color="#23275D"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Mono', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="900" height="110" rx="8" fill="#00000B"/>
+  <rect x="1" y="1" width="898" height="108" rx="7" fill="none" stroke="#253D6E" stroke-width="1.2"/>
+
+  <!-- Animated Signal Waves -->
+  <path d="M 24 44 Q 90 20 156 44 T 288 44 T 420 44 T 552 44 T 684 44 T 816 44 L 876 44" fill="none" stroke="#253D6E" stroke-width="1.2">
+    <animate attributeName="d"
+      values="M 24 44 Q 90 20 156 44 T 288 44 T 420 44 T 552 44 T 684 44 T 816 44 L 876 44;
+              M 24 44 Q 90 68 156 44 T 288 44 T 420 44 T 552 44 T 684 44 T 816 44 L 876 44;
+              M 24 44 Q 90 20 156 44 T 288 44 T 420 44 T 552 44 T 684 44 T 816 44 L 876 44"
+      dur="4.8s" repeatCount="indefinite"/>
+  </path>
+
+  <path d="M 24 44 Q 90 62 156 44 T 288 44 T 420 44 T 552 44 T 684 44 T 816 44 L 876 44" fill="none" stroke="url(#waveGrad)" stroke-width="1.6" opacity="0.85">
+    <animate attributeName="d"
+      values="M 24 44 Q 90 62 156 44 T 288 44 T 420 44 T 552 44 T 684 44 T 816 44 L 876 44;
+              M 24 44 Q 90 26 156 44 T 288 44 T 420 44 T 552 44 T 684 44 T 816 44 L 876 44;
+              M 24 44 Q 90 62 156 44 T 288 44 T 420 44 T 552 44 T 684 44 T 816 44 L 876 44"
+      dur="4.8s" repeatCount="indefinite"/>
+  </path>
+
+  <text x="450" y="76" text-anchor="middle" class="mono" font-size="12" fill="#A3F5FA" font-style="italic">"No matter where you go, everyone's connected."</text>
+  <text x="450" y="95" text-anchor="middle" class="mono" font-size="10" fill="#4E6B8E" letter-spacing="1.5">END_OF_TRANSMISSION // COPLAND OS ENTERPRISE // NODE dvcdvcdd</text>
+</svg>
