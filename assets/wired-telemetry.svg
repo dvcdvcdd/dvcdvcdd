@@ -20,7 +20,7 @@
   <rect x="1" y="21" width="898" height="10" fill="#081024"/>
   <line x1="1" y1="31" x2="899" y2="31" stroke="#253D6E" stroke-width="1"/>
   <text x="18" y="20" class="mono" font-size="11.5" font-weight="700" fill="#7FD8E8" letter-spacing="1.2">LAYER 03 // WIRED_TELEMETRY</text>
-  <text x="882" y="20" text-anchor="end" class="mono" font-size="10.5" fill="#4ADE80">SYNC :: 2026-12-31 UTC</text>
+  <text x="882" y="20" text-anchor="end" class="mono" font-size="10.5" fill="#4ADE80">SYNC :: 2027-01-01 UTC</text>
 
   <!-- KPI Cells -->
   <rect x="24" y="46" width="204" height="68" rx="5" fill="#081024" stroke="#253D6E" stroke-width="1"/><text x="38" y="68" class="mono" font-size="10.5" fill="#8BA8C8" letter-spacing="1">PUBLIC_REPOS</text><text x="38" y="99" class="mono" font-size="24" font-weight="700" fill="#7FD8E8">19</text><rect x="240" y="46" width="204" height="68" rx="5" fill="#081024" stroke="#253D6E" stroke-width="1"/><text x="254" y="68" class="mono" font-size="10.5" fill="#8BA8C8" letter-spacing="1">YEAR_CONTRIBS</text><text x="254" y="99" class="mono" font-size="24" font-weight="700" fill="#A3F5FA">72</text><rect x="456" y="46" width="204" height="68" rx="5" fill="#081024" stroke="#253D6E" stroke-width="1"/><text x="470" y="68" class="mono" font-size="10.5" fill="#8BA8C8" letter-spacing="1">TOTAL_STARS</text><text x="470" y="99" class="mono" font-size="24" font-weight="700" fill="#F5B74F">2</text><rect x="672" y="46" width="204" height="68" rx="5" fill="#081024" stroke="#253D6E" stroke-width="1"/><text x="686" y="68" class="mono" font-size="10.5" fill="#8BA8C8" letter-spacing="1">FOLLOWERS</text><text x="686" y="99" class="mono" font-size="24" font-weight="700" fill="#4ADE80">1</text>
